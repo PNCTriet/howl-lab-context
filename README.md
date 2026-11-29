@@ -1,6 +1,6 @@
 # HOWL LAB — Handoff / Context Pack
 
-**Cập nhật lần cuối:** 2026-10-27 (Asia/Saigon, UTC+7)
+**Cập nhật lần cuối:** 2026-11-29 (Asia/Saigon, UTC+7)
 **Mục đích:** Để một AI mới (ví dụ IVAN trên tài khoản Cursor khác) hoặc người khác đọc folder này là nắm đủ bối cảnh và làm tiếp việc của HOWL LAB.
 **Quy tắc:** Không có secret (token, key, password, OTP) trong folder này. Chỉ ghi sự thật đã kiểm chứng; chỗ chưa chắc ghi rõ "chưa xác minh".
 
@@ -21,7 +21,8 @@
 13. `11-ivan-voice-and-visit-ux-2026-10-05.md` — quy tắc xưng hô IVAN (`dạ/thưa`) và UX Virtual Visit.
 14. `12-virtual-visit-handoff-2pct-2026-10-05.md` — handoff Virtual Visit self-host (`243f519`).
 15. `13-cap-nhat-2026-10-27.md` — **Cập nhật tổng hợp đến 27/10/2026** (Standing rules, TAPTAP, EOI, ViCall, Vivis, Tryon, danh mục 10+ dự án và hạ tầng MCP 3 Supabase / 3 Gmail).
-16. `docs/` — bản sao tài liệu gốc (Personal OS Phase 0, HowlsOS spec, brief). `assets/` — ảnh mockup.
+16. `14-howlslab-site-homepage-2026-11-29.md` — quyết định 29/11/2026: homepage howlslab.com trở lại trang tổng hợp sản phẩm; PR `howlslab-site` #5 chờ duyệt, production vẫn là Fitting Lab.
+17. `docs/` — bản sao tài liệu gốc (Personal OS Phase 0, HowlsOS spec, brief). `assets/` — ảnh mockup.
 
 ## Bắt đầu nhanh (prompt dán cho AI mới)
 
